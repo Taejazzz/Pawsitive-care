@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Complete Your Payment</h1>
+        <div id="payment-details">
+            <p id="payment-method">Payment Method: </p>
+            <div id="qr-code" style="display: none;">
+                <img src="images/gypay-qr.jpeg" alt="QR Code" width="300">
+                <p>Scan the QR code to pay</p>
+            </div>
+            <div id="card-details" style="display: none;">
+                <input type="text" placeholder="Card Number" required>
+                <input type="text" placeholder="Expiry Date (MM/YY)" required>
+                <input type="text" placeholder="CVV" required>
+                <button onclick="confirmPayment()">Pay ₹200</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
